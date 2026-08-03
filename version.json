@@ -1,6 +1,6 @@
 {
     "minVersion": 1,
-    "targetVersion": 2,
-    "infoVersion": 2,
-    "versionName": "1.1.0"
+    "targetVersion": 16,
+    "infoVersion": 16,
+    "versionName": "1.5.8"
 }
