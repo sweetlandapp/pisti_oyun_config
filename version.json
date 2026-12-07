@@ -1,8 +1,8 @@
 {
     "minVersion": 31,
     "targetVersion": 16,
-    "infoVersion": 54,
-    "versionName": "1.8.1",
+    "infoVersion": 46,
+    "versionName": "1.7.6",
     "games": {
         "batak": { "enabled": true, "online": true },
         "hearts": { "enabled": true },
