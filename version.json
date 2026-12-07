@@ -2,5 +2,12 @@
     "minVersion": 31,
     "targetVersion": 16,
     "infoVersion": 16,
-    "versionName": "1.6.9"
+    "versionName": "1.6.9",
+    "games": {
+        "batak": { "enabled": true, "online": true },
+        "hearts": { "enabled": true },
+        "pis_yedili": { "enabled": true },
+        "spades": { "enabled": true },
+        "king": { "enabled": true }
+    }
 }
